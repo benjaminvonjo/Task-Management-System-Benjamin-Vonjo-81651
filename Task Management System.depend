@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1779802323 source:c:\users\my pc\onedrive\desktop\task management system project\task management system\main.cpp
+	<iostream>
+	"TaskManager.h"
+
+1779802323 c:\users\my pc\onedrive\desktop\task management system project\task management system\taskmanager.h
+	<iostream>
+	<vector>
+	"Task.h"
+
+1779802323 c:\users\my pc\onedrive\desktop\task management system project\task management system\task.h
+	<iostream>
+
+1779802323 source:c:\users\my pc\onedrive\desktop\task management system project\task management system\task.cpp
+	"Task.h"
+
+1779802323 source:c:\users\my pc\onedrive\desktop\task management system project\task management system\taskmanager.cpp
+	"TaskManager.h"
+
